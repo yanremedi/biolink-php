@@ -7,7 +7,7 @@
         "Instagram" => "https://instagram.com/yan.remedi",
         "WhatsApp"  => "https://wa.me/17997191555",
         "Meu Jogo Favorito" => "https://playvalorant.com",
-        "Música do Momento" => "https://youtube.com/"
+        "Música do Momento" => "https://www.deezer.com/search/eu%20te%20se"
     ];
 
     $link_vip = "Instagram";

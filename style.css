@@ -1,0 +1,96 @@
+body {
+    background-color: #4b5c65;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.container {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.avatar {
+    width: 120px;
+    border-radius: 50%;
+    border: 3px solid #5bc0be;
+}
+
+.btn {
+    display: block;
+    background-color: #1c2541;
+    color: white;
+    padding: 15px;
+    margin: 10px 0;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #3a506b;
+    transform: scale(1.02);
+}
+
+.destaque {
+    background-color: #5bc0be !important;
+    color: black !important;
+    font-weight: bold;
+    transform: scale(1.05);
+}
+
+.area-contato {
+    margin-top: 30px;
+    border-top: 1px solid #333;
+    padding-top: 20px;
+}
+
+.btn-msg {
+    display: inline-block;
+    background-color: #e94560;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-msg:hover {
+    background-color: #ff2e63;
+    transform: scale(1.1);
+}
+
+.campo-texto {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: none;
+}
+
+.erro {
+    background-color: #ff4d4d;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.sucesso {
+    background-color: #4cd137;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.btn-voltar {
+    display: inline-block;
+    background-color: #3a506b;
+    color: white;
+    text-decoration: none;
+    padding: 8px 20px;
+    border-radius: 6px;
+}
+
+.btn-voltar:hover {
+    background-color: #1c2541;
+}

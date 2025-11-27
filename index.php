@@ -6,7 +6,7 @@
     $links = [
         "Instagram" => "https://instagram.com/yan.remedi",
         "WhatsApp"  => "https://wa.me/17997191555",
-        "Meu Jogo Favorito" => "https://playvalorant.com",
+        "Meu Jogo Favorito" => "https://store.steampowered.com/app/3405690/EA_SPORTS_FC_26/",
         "Música do Momento" => "https://www.deezer.com/search/eu%20te%20se"
     ];
 

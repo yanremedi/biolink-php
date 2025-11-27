@@ -1,6 +1,6 @@
 <?php
     $nome = "Yan Remedi";
-    $bio = "Tenho 17 anos e amo o Corinthians 🖤";
+    $bio = "Tenho 17 anos e amo o Corinthians 🖤.";
     $imagem = "https://lh3.googleusercontent.com/a/ACg8ocL5Ycrpq3M5JGuoyX4eYsilPCctV7nnc2jhxXtlOZV4ejgvCjE=s360-c-no";
 
     $links = [
